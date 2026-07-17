@@ -1,0 +1,6 @@
+{
+  "name": "EatMeUG Storefront",
+  "description": "Nansana's ultimate fast-food powerhouse, famous for massive digital deals, crispy chicken combos, pizzas, and burger offers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
